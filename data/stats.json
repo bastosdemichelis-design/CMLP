@@ -1383,13 +1383,13 @@
     "pilote": "Alex",
     "transpondeur": "3657433",
     "year": 2026,
-    "sessions": 29,
-    "laps": 1746,
+    "sessions": 30,
+    "laps": 1822,
     "bestLap": 28.734,
     "best3Consecutive": 36.153333333333336,
     "maxSpeed": 36.96,
-    "averageLap": 46.34823741038751,
-    "totalRuntimeMinutes": 1292.57955
+    "averageLap": 46.34823740783503,
+    "totalRuntimeMinutes": 1350.7052166666665
   },
   {
     "pilote": "Christophe Raboulin",
@@ -2160,7 +2160,7 @@
     "totalRuntimeMinutes": 251.54776666666675
   },
   {
-    "pilote": "E817 max6mik",
+    "pilote": "seb6mik / Rayan",
     "transpondeur": "9587868",
     "year": 2022,
     "sessions": 2,
@@ -2811,13 +2811,13 @@
     "pilote": "gabriel gerard",
     "transpondeur": "4283420",
     "year": 2026,
-    "sessions": 35,
-    "laps": 1715,
+    "sessions": 36,
+    "laps": 1721,
     "bestLap": 31.661,
     "best3Consecutive": 35.37533333333334,
     "maxSpeed": 33.543,
-    "averageLap": 51.20685337095237,
-    "totalRuntimeMinutes": 1395.3136333333334
+    "averageLap": 51.20685337090879,
+    "totalRuntimeMinutes": 1400.06915
   },
   {
     "pilote": "9432887 [0]",
@@ -3228,7 +3228,7 @@
     "totalRuntimeMinutes": 275.8847
   },
   {
-    "pilote": "N1E 6mik",
+    "pilote": "N2E seb6mik",
     "transpondeur": "6341309",
     "year": 2022,
     "sessions": 2,
@@ -3483,13 +3483,13 @@
     "pilote": "tekno 2.2",
     "transpondeur": "6514210",
     "year": 2026,
-    "sessions": 18,
-    "laps": 855,
+    "sessions": 19,
+    "laps": 899,
     "bestLap": 33.193,
     "best3Consecutive": 37.98233333333334,
     "maxSpeed": 31.995,
-    "averageLap": 49.27107925364692,
-    "totalRuntimeMinutes": 677.6112999999998
+    "averageLap": 49.271083100040485,
+    "totalRuntimeMinutes": 714.0197166666666
   },
   {
     "pilote": "7367839 [0]",
@@ -4188,7 +4188,7 @@
     "totalRuntimeMinutes": 131.3772
   },
   {
-    "pilote": "E817 max6mik",
+    "pilote": "seb6mik / Rayan",
     "transpondeur": "9587868",
     "year": 2021,
     "sessions": 1,
@@ -4932,7 +4932,7 @@
     "totalRuntimeMinutes": 117.48383333333327
   },
   {
-    "pilote": "N1E 6mik",
+    "pilote": "N2E seb6mik",
     "transpondeur": "6341309",
     "year": 2025,
     "sessions": 3,
@@ -18168,7 +18168,7 @@
     "totalRuntimeMinutes": 62.91908333333333
   },
   {
-    "pilote": "6236914 [0]",
+    "pilote": "XB4 seb6mik",
     "transpondeur": "6236914",
     "year": 2025,
     "sessions": 1,
