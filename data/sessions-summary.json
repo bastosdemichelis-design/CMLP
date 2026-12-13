@@ -1,5 +1,115 @@
 [
   {
+    "id": 8729748445,
+    "pilote": "Hervé 2",
+    "transpondeur": "5565278",
+    "date": "2026-12-06T14:38:04+01:00",
+    "year": 2026,
+    "laps": 28,
+    "bestLap": 43.98,
+    "best3Consecutive": 45.690666666666665,
+    "maxSpeed": 24.147
+  },
+  {
+    "id": 8729748397,
+    "pilote": "Alex",
+    "transpondeur": "3657433",
+    "date": "2026-12-06T14:21:47+01:00",
+    "year": 2026,
+    "laps": 57,
+    "bestLap": 38.72,
+    "best3Consecutive": 41.205333333333336,
+    "maxSpeed": 27.428
+  },
+  {
+    "id": 8729748391,
+    "pilote": "Mbx8 thermique",
+    "transpondeur": "6649978",
+    "date": "2026-12-06T14:21:46+01:00",
+    "year": 2026,
+    "laps": 72,
+    "bestLap": 38.995,
+    "best3Consecutive": 41.20033333333333,
+    "maxSpeed": 27.234
+  },
+  {
+    "id": 8729748244,
+    "pilote": "Alex",
+    "transpondeur": "3657433",
+    "date": "2026-11-29T15:28:02+01:00",
+    "year": 2026,
+    "laps": 34,
+    "bestLap": 42.159,
+    "best3Consecutive": 42.419333333333334,
+    "maxSpeed": 25.19
+  },
+  {
+    "id": 8729747431,
+    "pilote": "MUGEN Mathieu",
+    "transpondeur": "3896571",
+    "date": "2026-11-28T14:31:39+01:00",
+    "year": 2026,
+    "laps": 56,
+    "bestLap": 40.359,
+    "best3Consecutive": 41.54666666666666,
+    "maxSpeed": 26.314
+  },
+  {
+    "id": 8729747305,
+    "pilote": "DAVID - TEKNO EB48",
+    "transpondeur": "6615370",
+    "date": "2026-11-28T14:19:35+01:00",
+    "year": 2026,
+    "laps": 53,
+    "bestLap": 39.245,
+    "best3Consecutive": 44.139,
+    "maxSpeed": 27.061
+  },
+  {
+    "id": 8729746954,
+    "pilote": "fabulous fab",
+    "transpondeur": "9440443",
+    "date": "2026-11-28T11:58:12+01:00",
+    "year": 2026,
+    "laps": 29,
+    "bestLap": 27.835,
+    "best3Consecutive": 47.214,
+    "maxSpeed": 38.153
+  },
+  {
+    "id": 8729746912,
+    "pilote": "tom",
+    "transpondeur": "6402769",
+    "date": "2026-11-28T11:46:19+01:00",
+    "year": 2026,
+    "laps": 75,
+    "bestLap": 36.51,
+    "best3Consecutive": 39.62966666666666,
+    "maxSpeed": 29.088
+  },
+  {
+    "id": 8729746891,
+    "pilote": "GainZz",
+    "transpondeur": "7392710",
+    "date": "2026-11-28T11:34:24+01:00",
+    "year": 2026,
+    "laps": 76,
+    "bestLap": 39.155,
+    "best3Consecutive": 42.16366666666667,
+    "maxSpeed": 27.123
+  },
+  {
+    "id": 8729746861,
+    "pilote": "Max elec",
+    "transpondeur": "5544850",
+    "date": "2026-11-28T11:23:46+01:00",
+    "year": 2026,
+    "laps": 40,
+    "bestLap": 38.059,
+    "best3Consecutive": 41.127,
+    "maxSpeed": 27.904
+  },
+  {
     "id": 8656096278,
     "pilote": "tekno 2.2",
     "transpondeur": "6514210",
@@ -595,7 +705,7 @@
   },
   {
     "id": 8449503430,
-    "pilote": "HB Th",
+    "pilote": "Thermique",
     "transpondeur": "8021147",
     "date": "2026-10-11T08:28:48+02:00",
     "year": 2026,
@@ -6953,7 +7063,7 @@
   },
   {
     "id": 7686492585,
-    "pilote": "HB Th",
+    "pilote": "Thermique",
     "transpondeur": "8021147",
     "date": "2026-04-19T08:22:17+02:00",
     "year": 2026,
@@ -9197,7 +9307,7 @@
   },
   {
     "id": 6688365928,
-    "pilote": "HB Th",
+    "pilote": "Thermique",
     "transpondeur": "8021147",
     "date": "2025-10-05T08:21:06+02:00",
     "year": 2025,
@@ -26137,7 +26247,7 @@
   },
   {
     "id": 4613692485,
-    "pilote": "HB Th",
+    "pilote": "Thermique",
     "transpondeur": "8021147",
     "date": "2024-04-21T08:09:48+02:00",
     "year": 2024,
@@ -52141,7 +52251,7 @@
   },
   {
     "id": 862465940,
-    "pilote": "HB Th",
+    "pilote": "Thermique",
     "transpondeur": "8021147",
     "date": "2022-02-26T14:20:43+01:00",
     "year": 2022,
@@ -66056,7 +66166,7 @@
   },
   {
     "id": 693763169,
-    "pilote": "HB Th",
+    "pilote": "Thermique",
     "transpondeur": "8021147",
     "date": "2019-03-31T09:40:16+02:00",
     "year": 2019,

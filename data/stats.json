@@ -387,13 +387,13 @@
     "pilote": "Hervé 2",
     "transpondeur": "5565278",
     "year": 2026,
-    "sessions": 15,
-    "laps": 635,
+    "sessions": 16,
+    "laps": 663,
     "bestLap": 25.75,
     "best3Consecutive": 29.717666666666663,
     "maxSpeed": 41.243,
-    "averageLap": 49.77624958638644,
-    "totalRuntimeMinutes": 512.48835
+    "averageLap": 49.77635648864518,
+    "totalRuntimeMinutes": 537.29695
   },
   {
     "pilote": "Mp10e ",
@@ -1152,6 +1152,18 @@
     "totalRuntimeMinutes": 78.57268333333334
   },
   {
+    "pilote": "fabulous fab",
+    "transpondeur": "9440443",
+    "year": 2026,
+    "sessions": 1,
+    "laps": 29,
+    "bestLap": 27.835,
+    "best3Consecutive": 47.214,
+    "maxSpeed": 38.153,
+    "averageLap": 59.984482758620686,
+    "totalRuntimeMinutes": 28.9925
+  },
+  {
     "pilote": "5176291 [0]",
     "transpondeur": "5176291",
     "year": 2022,
@@ -1383,13 +1395,13 @@
     "pilote": "Alex",
     "transpondeur": "3657433",
     "year": 2026,
-    "sessions": 30,
-    "laps": 1822,
+    "sessions": 32,
+    "laps": 1913,
     "bestLap": 28.734,
     "best3Consecutive": 36.153333333333336,
     "maxSpeed": 36.96,
-    "averageLap": 46.34823740783503,
-    "totalRuntimeMinutes": 1350.7052166666665
+    "averageLap": 46.34823740819431,
+    "totalRuntimeMinutes": 1421.5653999999997
   },
   {
     "pilote": "Christophe Raboulin",
@@ -2151,13 +2163,13 @@
     "pilote": "Thermique",
     "transpondeur": "8412067",
     "year": 2022,
-    "sessions": 3,
-    "laps": 332,
+    "sessions": 4,
+    "laps": 371,
     "bestLap": 30.449,
     "best3Consecutive": 36.412,
     "maxSpeed": 34.878,
-    "averageLap": 45.39731442087246,
-    "totalRuntimeMinutes": 251.54776666666675
+    "averageLap": 47.80514244395272,
+    "totalRuntimeMinutes": 285.6335000000001
   },
   {
     "pilote": "seb6mik / Rayan",
@@ -2619,13 +2631,13 @@
     "pilote": "Mbx8 thermique",
     "transpondeur": "6649978",
     "year": 2026,
-    "sessions": 12,
-    "laps": 789,
+    "sessions": 13,
+    "laps": 861,
     "bestLap": 31.197,
     "best3Consecutive": 35.410666666666664,
     "maxSpeed": 34.042,
-    "averageLap": 45.249830155297346,
-    "totalRuntimeMinutes": 566.5747333333334
+    "averageLap": 45.250997452935565,
+    "totalRuntimeMinutes": 622.4596833333333
   },
   {
     "pilote": "Agama A319E",
@@ -3303,13 +3315,13 @@
     "pilote": "MUGEN Mathieu",
     "transpondeur": "3896571",
     "year": 2026,
-    "sessions": 24,
-    "laps": 1382,
+    "sessions": 25,
+    "laps": 1438,
     "bestLap": 32.745,
     "best3Consecutive": 39.461000000000006,
     "maxSpeed": 32.432,
-    "averageLap": 48.59532581667007,
-    "totalRuntimeMinutes": 1077.7764333333334
+    "averageLap": 48.59532545298856,
+    "totalRuntimeMinutes": 1120.5087
   },
   {
     "pilote": "3884805 [0]",
@@ -5136,7 +5148,7 @@
     "totalRuntimeMinutes": 291.3907166666668
   },
   {
-    "pilote": "HB Th",
+    "pilote": "Thermique",
     "transpondeur": "8021147",
     "year": 2019,
     "sessions": 1,
@@ -5595,13 +5607,13 @@
     "pilote": "tom",
     "transpondeur": "6402769",
     "year": 2026,
-    "sessions": 8,
-    "laps": 422,
+    "sessions": 9,
+    "laps": 497,
     "bestLap": 35.995,
     "best3Consecutive": 36.595333333333336,
     "maxSpeed": 29.504,
-    "averageLap": 47.88147476404903,
-    "totalRuntimeMinutes": 314.9497833333333
+    "averageLap": 47.914479523664426,
+    "totalRuntimeMinutes": 376.43563333333327
   },
   {
     "pilote": "joseM HB",
@@ -8173,15 +8185,15 @@
   },
   {
     "pilote": "Thermique",
-    "transpondeur": "8412067",
+    "transpondeur": "8021147",
     "year": 2026,
-    "sessions": 3,
-    "laps": 167,
+    "sessions": 5,
+    "laps": 307,
     "bestLap": 37.548,
     "best3Consecutive": 38.26466666666666,
     "maxSpeed": 28.284,
-    "averageLap": 41.871679362705414,
-    "totalRuntimeMinutes": 116.34988333333334
+    "averageLap": 43.247418180314845,
+    "totalRuntimeMinutes": 223.97134999999997
   },
   {
     "pilote": "6420908 [0]",
@@ -8523,13 +8535,13 @@
     "pilote": "GainZz",
     "transpondeur": "7392710",
     "year": 2026,
-    "sessions": 2,
-    "laps": 188,
+    "sessions": 3,
+    "laps": 264,
     "bestLap": 37.659,
     "best3Consecutive": 39.684666666666665,
     "maxSpeed": 28.2,
-    "averageLap": 47.152779452054794,
-    "totalRuntimeMinutes": 148.98284999999998
+    "averageLap": 48.230996962869504,
+    "totalRuntimeMinutes": 211.93343333333334
   },
   {
     "pilote": "8948521 [0]",
@@ -9207,13 +9219,13 @@
     "pilote": "Thermique",
     "transpondeur": "8412067",
     "year": 2025,
-    "sessions": 4,
-    "laps": 300,
+    "sessions": 5,
+    "laps": 345,
     "bestLap": 37.99,
     "best3Consecutive": 39.85633333333333,
     "maxSpeed": 27.955,
-    "averageLap": 44.81064339558995,
-    "totalRuntimeMinutes": 222.38078333333334
+    "averageLap": 45.071693313890606,
+    "totalRuntimeMinutes": 258.94100000000003
   },
   {
     "pilote": "Raph",
@@ -9418,6 +9430,18 @@
     "maxSpeed": 27.906,
     "averageLap": 48.05539714452213,
     "totalRuntimeMinutes": 134.94461666666663
+  },
+  {
+    "pilote": "Max elec",
+    "transpondeur": "5544850",
+    "year": 2026,
+    "sessions": 1,
+    "laps": 40,
+    "bestLap": 38.059,
+    "best3Consecutive": 41.127,
+    "maxSpeed": 27.904,
+    "averageLap": 52.36709999999999,
+    "totalRuntimeMinutes": 34.91139999999999
   },
   {
     "pilote": "Ino-2",
@@ -10935,13 +10959,13 @@
     "pilote": "Thermique",
     "transpondeur": "8412067",
     "year": 2024,
-    "sessions": 5,
-    "laps": 331,
+    "sessions": 6,
+    "laps": 387,
     "bestLap": 38.807,
     "best3Consecutive": 39.74966666666666,
     "maxSpeed": 27.366,
-    "averageLap": 44.2522158959618,
-    "totalRuntimeMinutes": 248.58325000000005
+    "averageLap": 44.3586262371514,
+    "totalRuntimeMinutes": 291.5628666666667
   },
   {
     "pilote": " JeR S35-3e",
@@ -12024,6 +12048,18 @@
     "totalRuntimeMinutes": 102.79365000000001
   },
   {
+    "pilote": "DAVID - TEKNO EB48",
+    "transpondeur": "6615370",
+    "year": 2026,
+    "sessions": 1,
+    "laps": 53,
+    "bestLap": 39.245,
+    "best3Consecutive": 44.139,
+    "maxSpeed": 27.061,
+    "averageLap": 54.055735849056596,
+    "totalRuntimeMinutes": 47.74923333333333
+  },
+  {
     "pilote": "8411084",
     "transpondeur": "8411084",
     "year": 2024,
@@ -12394,18 +12430,6 @@
     "maxSpeed": 26.896,
     "averageLap": 49.423313737220184,
     "totalRuntimeMinutes": 610.9812
-  },
-  {
-    "pilote": "HB Th",
-    "transpondeur": "8021147",
-    "year": 2026,
-    "sessions": 2,
-    "laps": 140,
-    "bestLap": 39.5,
-    "best3Consecutive": 40.086999999999996,
-    "maxSpeed": 26.886,
-    "averageLap": 46.16908080808081,
-    "totalRuntimeMinutes": 107.62146666666666
   },
   {
     "pilote": "Mbx8r Thermique",
@@ -14604,18 +14628,6 @@
     "totalRuntimeMinutes": 67.09463333333335
   },
   {
-    "pilote": "HB Th",
-    "transpondeur": "8021147",
-    "year": 2024,
-    "sessions": 1,
-    "laps": 56,
-    "bestLap": 40.781,
-    "best3Consecutive": 41.732,
-    "maxSpeed": 26.042,
-    "averageLap": 46.049589285714276,
-    "totalRuntimeMinutes": 42.97961666666666
-  },
-  {
     "pilote": "Hervé 1",
     "transpondeur": "7477884",
     "year": 2024,
@@ -14770,18 +14782,6 @@
     "maxSpeed": 25.961,
     "averageLap": 45.23472727272727,
     "totalRuntimeMinutes": 24.879099999999998
-  },
-  {
-    "pilote": "HB Th",
-    "transpondeur": "8021147",
-    "year": 2022,
-    "sessions": 1,
-    "laps": 39,
-    "bestLap": 40.931,
-    "best3Consecutive": 42.56966666666667,
-    "maxSpeed": 25.946,
-    "averageLap": 52.43958974358976,
-    "totalRuntimeMinutes": 34.085733333333344
   },
   {
     "pilote": "Alexis Xb8",
@@ -15538,18 +15538,6 @@
     "maxSpeed": 25.536,
     "averageLap": 49.99980438075749,
     "totalRuntimeMinutes": 140.98593333333335
-  },
-  {
-    "pilote": "HB Th",
-    "transpondeur": "8021147",
-    "year": 2025,
-    "sessions": 1,
-    "laps": 45,
-    "bestLap": 41.609,
-    "best3Consecutive": 43.69200000000001,
-    "maxSpeed": 25.523,
-    "averageLap": 48.746955555555544,
-    "totalRuntimeMinutes": 36.560216666666655
   },
   {
     "pilote": "5286361 [0]",
