@@ -2823,13 +2823,13 @@
     "pilote": "gabriel gerard",
     "transpondeur": "4283420",
     "year": 2026,
-    "sessions": 36,
-    "laps": 1721,
+    "sessions": 37,
+    "laps": 1741,
     "bestLap": 31.661,
     "best3Consecutive": 35.37533333333334,
     "maxSpeed": 33.543,
-    "averageLap": 51.20685337090879,
-    "totalRuntimeMinutes": 1400.06915
+    "averageLap": 51.20685337095266,
+    "totalRuntimeMinutes": 1416.92585
   },
   {
     "pilote": "9432887 [0]",
